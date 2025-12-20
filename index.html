@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Perfume Shop</title>
+</head>
+
+<body>
+  <script>
+    // kontroll login
+    const isLoggedIn = localStorage.getItem("ps_logged_in") === "true";
+
+    if (isLoggedIn) {
+      // user është kyçur → homepage
+      window.location.replace("homepage.html");
+    } else {
+      // s’është kyçur → kontrollo a ka user-a
+      const users = JSON.parse(localStorage.getItem("ps_users") || "[]");
+
+      if (users.length > 0) {
+        // ka llogari → login
+        window.location.replace("signup.html");
+      } else {
+        // s’ka asnjë llogari → signup
+        window.location.replace("login.html");
+      }
+    }
+  </script>
+</body>
+</html>
