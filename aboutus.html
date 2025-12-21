@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - aromé</title>
+
+  <!-- lidhja si file i thjeshte -->
+  <link rel="stylesheet" href="CSS/aboutus.css" />
+
+  <!-- FontAwesome (si ne PHP) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+  <script src="aboutus.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Aromé</h1>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Homepage</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#types">Types</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About aromé</h2>
+    <p>
+      Aromé offers a diverse collection of perfumes crafted for both women and men.
+      Blending premium ingredients with unique scents, our fragrances cater to every style and occasion,
+      delivering elegance and individuality in every bottle.
+    </p>
+    <img src="images/lancome.jpg" alt="Perfume bottles" width="300" />
+  </section>
+
+  <!-- Filter Section -->
+  <section id="filter">
+    <h2>Filter Perfumes by Keyword</h2>
+
+    <!-- frontend filter (pa PHP) -->
+    <form id="filterForm">
+      <input id="keywordInput" type="text" name="keyword" placeholder="Enter keyword..." />
+      <button type="submit">Filter</button>
+      <button id="resetBtn" type="button">Reset</button>
+    </form>
+
+    <p id="filterInfo" style="margin-top:10px;"></p>
+  </section>
+
+  <!-- Perfume Types Section -->
+  <section id="types">
+    <h2>Types of Perfumes</h2>
+
+    <h3>Men's Perfumes</h3>
+    <div id="menTableWrap"></div>
+
+    <h3>Women's Perfumes</h3>
+    <div id="womenTableWrap"></div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions? <a href="contactus.html">Email us</a> and we will get back to you soon!</p>
+  </section>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopButton">⬆️ Back to Top</button>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>Follow us on:</p>
+    <div class="footer-icons">
+      <a href="https://www.facebook.com" target="_blank" aria-label="Follow us on facebook"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com" target="_blank" aria-label="Follow us on instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.twitter.com" target="_blank" aria-label="Follow us on twitter"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.linkedin.com" target="_blank" aria-label="Follow us on linkedin"><i class="fab fa-linkedin"></i></a>
+    </div>
+
+    <!-- Vizitat (frontend) -->
+    <p id="visitLine"></p>
+
+    <p id="copyrightLine"></p>
+  </footer>
+
+</body>
+</html>
