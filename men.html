@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Shop</title>
+
+  <!-- vetem filename siç the -->
+  <link rel="stylesheet" href="CSS/men.css" />
+
+  <script src="men.js" defer></script>
+
+  <!-- ikona -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<!-- Add to Cart Modal -->
+<div id="addConfirm" class="confirm-overlay">
+  <div class="confirm-box">
+    <button class="close-confirm" id="closeConfirm">✖</button>
+
+    <img id="confirmImg" src="" alt="">
+    <h3 id="confirmName"></h3>
+
+    <div class="confirm-actions">
+      <button id="continueShop">Continue Shopping</button>
+      <a href="cart.html">Go to Cart</a>
+    </div>
+  </div>
+</div>
+
+
+<body>
+  <header>
+    <div class="logo">Online Shop</div>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Homepage</a></li>
+        <li><a href="women.html">Women</a></li>
+        <li><a href="#">Men</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="cart" id="cartToggle">
+      <span style="color: white; font-size: 18px;">Cart 🛒</span>
+      <span class="cart-items" id="cart-count" style="background-color: red; color: white; padding: 4px 8px; border-radius: 10px; margin-left: 8px;">
+        0
+      </span>
+    </div>
+  </header>
+
+  <!-- Side cart -->
+  <div id="side-cart" class="side-cart">
+    <div class="cart-header" style="padding: 10px; border-bottom: 1px solid #ccc;">
+      <h2 style="display: inline;">Your Cart</h2>
+      <button id="cartCloseBtn" style="float: right;">✖</button>
+    </div>
+
+    <div class="cart-content" id="cart-content">
+      <p style="padding: 10px;">Your cart is empty.</p>
+    </div>
+
+    <div id="checkoutWrap" style="padding: 15px; text-align: center; display:none;">
+      <a href="cart.html" style="background-color: #2c3e50; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">
+        Checkout
+      </a>
+    </div>
+  </div>
+
+  <!-- Day message -->
+  <div style="background-color: #f0f0f0; padding: 10px; margin: 20px 0; border-left: 5px solid orange;">
+    <h3 id="dayMessage"></h3>
+  </div>
+
+  <section class="hero hero-flex">
+
+  <!-- VIDEO MAJTAS -->
+  <div class="hero-video">
+    <video autoplay muted loop playsinline>
+      <source src="video/men perfumes.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- TEKSTI EKZISTUES -->
+  <div class="hero-content">
+    <h1>Welcome to Online Shop</h1>
+    <p>Shop the latest trends in perfumes.</p>
+  </div>
+
+</section>
+
+
+  <!-- Product of the day -->
+  <section class="product-of-day" style="background-color:rgb(195, 214, 227); padding: 30px; margin: 30px; border: 2px solid #2c3e50; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    <h2 style="
+  color:#2c3e50;
+  text-align:center;
+  font-size:60px;
+  margin:0;
+">
+  Featured Products
+</h2>
+
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    
+    <div id="productsList"></div>
+
+    <div class="cart-details" style="text-align: center; margin: 20px 0;">
+      <h1 style="color: #ffc0cb;" id="randomSlogan"></h1>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="yearNow"></span> Online Shop</p>
+  </footer>
+</body>
+</html>
