@@ -1,0 +1,9 @@
+STUDENT PACKAGE — QUICK START
+- Open Handout_A_Images_Formats.docx and follow the tasks. Use Handout_A_Starter/ for your files.
+- Open Handout_B_Audio_Video.docx and follow the tasks. Use Handout_B_Starter/ for code and media.
+- Replace the empty placeholder media files with real clips/audio/poster images.
+- Keep your folder structure when submitting.
+•
+ Logo SVG qëndron e mprehtë kur e zmadhon, PNG bëhet e paqartë.
+• Foto JPG me cilësi 85 duket e mirë për web, ndërsa me 40 cilësi shfaq blloqe dhe humb detaje.
+• Ikona PNG me transparencë përzihet bukur me sfondin, ndërsa GIF ka halo rreth skajeve dhe nuk duket e qetë.
