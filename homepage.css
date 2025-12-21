@@ -1,0 +1,526 @@
+/* ===========================
+   HOMEPAGE.CSS  (FULL FILE)
+   Works with: <link rel="stylesheet" href="CSS/homepage.css" />
+=========================== */
+
+:root{
+  --pink: #f2d1d3;
+  --pink2:#f6dde0;
+  --navy:#1f2a33;
+  --navy2:#223645;
+  --text:#1f2a33;
+  --muted: rgba(31,42,51,.72);
+  --white:#ffffff;
+  --shadow: 0 14px 30px rgba(0,0,0,.12);
+  --shadow2: 0 10px 20px rgba(0,0,0,.10);
+  --r: 18px;
+}
+
+/* ===========================
+   RESET
+=========================== */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(1200px 600px at 50% 0%, var(--pink2), var(--pink));
+  line-height:1.55;
+}
+img{max-width:100%; display:block}
+a{color:inherit; text-decoration:none}
+h1,h2,h3{margin:0 0 12px; line-height:1.15}
+p{margin:0 0 14px}
+
+/* ===========================
+   HEADER / BRAND
+=========================== */
+header{
+  background: rgba(255,255,255,.35);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(31,42,51,.10);
+  box-shadow: 0 10px 20px rgba(0,0,0,.06);
+  padding: 18px;
+}
+
+.logo,
+.brand,
+.site-title{
+  font-size: clamp(34px, 4vw, 58px);
+  font-weight: 900;
+  text-align:center;
+  letter-spacing:.5px;
+}
+
+header p{
+  text-align:center;
+  color: var(--muted);
+  font-weight:600;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:26px;
+  padding:14px 18px;
+  margin:0;
+  flex-wrap:wrap;
+}
+
+nav a{
+  font-weight:800;
+  color:var(--navy);
+}
+
+nav a:hover{
+  text-decoration: underline;
+  text-underline-offset:6px;
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+main,
+.container,
+.wrapper{
+  width:min(1120px,92%);
+  margin:20px auto 60px;
+}
+
+/* ===========================
+   HERO / NAVY SECTION
+=========================== */
+.hero,
+.intro,
+.banner,
+.home-hero,
+.welcome,
+.about-box{
+  width:100vw;
+  margin-left:50%;
+  transform:translateX(-50%);
+  padding:46px 18px;
+  background: linear-gradient(180deg, var(--navy2), var(--navy));
+  color:var(--white);
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;     /* 👈 tekst SIPËR, foto POSHTË */
+  align-items: center;        /* 👈 në mes horizontalisht */
+  justify-content: center;    /* 👈 në mes vertikalisht */
+  text-align: center;         /* 👈 tekst në qendër */
+}
+
+
+.hero h1,
+.hero h2{
+  color:#ffd7de;
+  font-weight:900;
+}
+.hero-text {
+  max-width: 820px;
+  margin: 0 auto 24px;
+  text-align: center;      /* 👈 TEKST NË MES */
+}
+
+
+
+
+/* ===========================
+   HERO IMAGE  (WIDE + SHORT)
+=========================== */
+.perfume-img {
+  width: 100%;
+  max-width: 260px;          /* 👈 s’e lejon me u zgjeru */
+  aspect-ratio: 2 / 3;       /* 👈 formë shishe parfumi */
+  object-fit: cover;
+
+  margin: 0 auto;
+  border-radius: 16px;
+
+  box-shadow: 0 14px 28px rgba(0,0,0,.18);
+  background: #fff;
+}
+.perfume-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 👈 5 parfuma në një rresht */
+  gap: 24px;                              /* hapësirë elegante */
+  max-width: 900px;
+  margin: 0 auto;                        /* në mes të faqes */
+}
+
+.add-cart-btn {
+  background-color: #1f2a33;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.add-cart-btn:hover {
+  background-color: #223645;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   CTA LINKS (jo button)
+=========================== */
+.hero a,
+.intro a,
+.banner a{
+  display:inline-block;
+  margin:8px 14px 0 0;
+  font-weight:900;
+  color:#ff9fb0;
+}
+
+.hero a:hover{
+  text-decoration:underline;
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+section{
+  margin:40px 0;
+}
+
+section h2{
+  font-size: clamp(22px,2.4vw,34px);
+  font-weight:900;
+}
+
+/* ===========================
+   CARDS / CONTENT BOXES
+=========================== */
+.card,
+.panel,
+.box{
+  background:rgba(255,255,255,.75);
+  border-radius:var(--r);
+  padding:20px;
+  box-shadow:var(--shadow);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer{
+  width:100vw;
+  margin-left:50%;
+  transform:translateX(-50%);
+  padding:20px;
+  background:linear-gradient(180deg,var(--navy2),var(--navy));
+  color:#ffd7de;
+  text-align:center;
+  font-size:13px;
+  font-weight:700;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width:720px){
+  nav ul{gap:14px}
+
+  .hero img,
+  .intro img,
+  .banner img{
+    height:200px; /* edhe më short në mobile */
+  }
+}
+/* vendos Top + Least paralel */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.stats-card {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+/* djathtas */
+.stats-card:last-child {
+  text-align: right;
+}
+/* ===============================
+   CART ICON – TOP LEFT (ALL IN ONE)
+================================ */
+
+/* Cart container */
+.cart-link{
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 9999;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(180deg, #223645, #223645);
+  color: #fff;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,.25);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+/* hover lift */
+.cart-link:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0,0,0,.35);
+}
+
+/* hide text inside cart (only icon stays) */
+.cart-link span{
+  display: none;
+}
+
+/* badge number */
+.cart-count{
+  position: absolute;
+  top: -6px;
+  right: -6px;
+
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+
+  background: #111;
+  color: #ffd7de;
+
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 999px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  transform: scale(.6);
+  transition: .2s ease;
+}
+
+/* show badge only on hover */
+.cart-link:hover .cart-count{
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* bounce animation on add */
+.cart-bounce{
+  animation: cartBounce .35s ease;
+}
+
+@keyframes cartBounce{
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+/* ===============================
+   LOGOUT BUTTON – TOP RIGHT NAVY
+================================ */
+
+/* kap butonin ekzistues logout/login */
+#authBtn{
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 9999;
+
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .3px;
+
+  border-radius: 999px;
+  border: none;
+
+  background: linear-gradient(180deg, #223645, #1f2a33);
+  color: #fff;
+
+  cursor: pointer;
+  text-decoration: none;
+
+  box-shadow: 0 8px 18px rgba(0,0,0,.28);
+  transition: transform .2s ease, box-shadow .2s ease, opacity .2s ease;
+}
+
+/* hover elegant */
+#authBtn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(0,0,0,.38);
+  opacity: .95;
+}
+
+/* active click */
+#authBtn:active{
+  transform: scale(.96);
+}
+
+/* në mobile pak më i vogël */
+@media (max-width: 600px){
+  #authBtn{
+    padding: 7px 12px;
+    font-size: 12px;
+    top: 14px;
+    right: 14px;
+  }
+}
+/* ===============================
+   FRAGRANCES TITLE – CENTER + NAVY
+================================ */
+
+#fragrancesTitle{
+  text-align: center;
+  color: #1f2a33 !important; /* navy */
+  font-weight: 900;
+  letter-spacing: .6px;
+  margin: 40px auto 30px;
+  font-size: clamp(22px, 2.4vw, 34px);
+}
+#testimonialsTitle {
+  color: #1f2a33 !important; /* navy */
+}
+/* ===============================
+   PERFUME CARDS – TEXT ALIGN LEFT / RIGHT
+================================ */
+
+/* layout bazë */
+.perfume-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+/* imazhi gjithmonë në mes */
+.perfume-card img {
+  justify-self: center;
+}
+
+/* ===============================
+   PARFUMET NË ANËN E MAJTË
+   (1, 3)
+================================ */
+.perfume-card:nth-child(odd) .perfume-body {
+  text-align: left;
+  align-items: flex-start;
+}
+
+.perfume-card:nth-child(odd) .perfume-bottom {
+  justify-content: flex-start;
+}
+
+/* ===============================
+   PARFUMET NË ANËN E DJATHTË
+   (2, 4)
+================================ */
+.perfume-card:nth-child(even) .perfume-body {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.perfume-card:nth-child(even) .perfume-bottom {
+  justify-content: flex-end;
+}
+
+/* rregullim i brendshëm */
+.perfume-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.perfume-bottom {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+
+}
+/* ===============================
+   VERTICAL AROMÉ – EMPTY SPACE
+   ONLY WHERE PERFUME-CARDS ARE
+================================ */
+
+/* kap vetëm seksionin që ka parfumet */
+section:has(.perfume-cards) {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* mbaj parfumet në mes */
+section:has(.perfume-cards) .perfume-cards {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* MAJTAS */
+section:has(.perfume-cards)::before {
+  content: "AROMÉ";
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+
+  font-size: 120px;
+  font-weight: 900;
+  letter-spacing: 8px;
+
+  color: rgba(31, 42, 51, 0.22); /* NAVY I DUKSHËM */
+  pointer-events: none;
+  user-select: none;
+}
+
+/* DJATHTAS */
+section:has(.perfume-cards)::after {
+  content: "AROMÉ";
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+
+  font-size: 120px;
+  font-weight: 900;
+  letter-spacing: 8px;
+
+  color: rgba(31, 42, 51, 0.22);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* MOBILE – fshihet */
+@media (max-width: 900px) {
+  section:has(.perfume-cards)::before,
+  section:has(.perfume-cards)::after {
+    display: none;
+  }
+}
