@@ -1,0 +1,116 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+:root{
+  --navy:#2c3e50;
+  --baby-pink:#f6e9ea;
+  --white:#ffffff;
+}
+
+/* PAGE */
+.signup-page{
+  min-height:100vh;
+  background: var(--baby-pink);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+/* CARD */
+.signup-card{
+  background: var(--white);
+  width:100%;
+  max-width:380px;
+  padding:34px 28px;
+  border-radius:22px;
+  box-shadow: 0 20px 45px rgba(44,62,80,.2);
+  text-align:center;
+}
+
+/* TITLE */
+.signup-card h1{
+  color:var(--navy);
+  font-size:26px;
+  font-weight:900;
+  margin-bottom:6px;
+}
+
+.subtitle{
+  font-size:14px;
+  color:#666;
+  margin-bottom:24px;
+}
+
+/* INPUTS */
+.signup-card input{
+  width:100%;
+  padding:14px 16px;
+  margin-bottom:14px;
+  border-radius:14px;
+  border:1px solid #ddd;
+  font-size:14px;
+  color:var(--navy);
+}
+
+.signup-card input:focus{
+  outline:none;
+  border-color:var(--navy);
+  box-shadow: 0 0 0 4px rgba(44,62,80,.08);
+}
+
+/* BUTTON */
+.signup-card button{
+  width:100%;
+  padding:14px;
+  margin-top:8px;
+  border:none;
+  border-radius:999px;
+  background: var(--navy);
+  color:#fff;
+  font-size:15px;
+  font-weight:900;
+  letter-spacing:.5px;
+  cursor:pointer;
+  transition:.25s ease;
+  box-shadow:0 10px 25px rgba(44,62,80,.35);
+}
+
+.signup-card button:hover{
+  transform: translateY(-2px);
+  box-shadow:0 16px 35px rgba(44,62,80,.45);
+}
+
+/* LOGIN LINK */
+.login-text{
+  margin-top:20px;
+  font-size:14px;
+  color:#555;
+}
+
+.login-text a{
+  color:var(--navy);
+  font-weight:700;
+  text-decoration:none;
+}
+
+.login-text a:hover{
+  text-decoration:underline;
+}
+
+/* MOBILE */
+@media (max-width:480px){
+  .signup-card{
+    padding:28px 22px;
+  }
+}
+.signup-logo {
+  width: 120px;        /* ndrysho nëse do më të madhe */
+  margin: 0 auto 20px;
+  display: block;
+}
+
