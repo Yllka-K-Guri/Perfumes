@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aromé — Homepage</title>
+
+  <!-- vetem filename siç the -->
+  <link rel="stylesheet" href="CSS/homepage.css" />
+
+  <!-- FontAwesome (ti po e përdor në icon classes) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <script src="homepage.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">
+        <h1 id="brandName">Aromé</h1>
+        <p id="byline" class="byline"></p>
+      </div>
+
+      <div class="header-actions">
+        <a href="cart.html" class="cart-link">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span id="cartCount" class="cart-count">0</span>
+        </a>
+
+        <button id="authBtn" class="auth-btn">Login</button>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul id="navList"></ul>
+    </nav>
+
+    <div class="socials" id="socials"></div>
+  </header>
+  
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h2 id="mainTitle"></h2>
+        <p id="description"></p>
+        <div class="hero-cta"></div> 
+      </div>
+
+      <div class="hero-media">
+        <img id="heroImage" alt="Aromé" />
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stats-card">
+        <h3>Top Perfumes</h3>
+        <div id="topPerfumes"></div>
+      </div>
+
+      <div class="stats-card">
+        <h3>Least Used Perfumes</h3>
+        <div id="leastPerfumes"></div>
+      </div>
+    </section>
+    
+
+    <!-- FRAGRANCES -->
+    <section class="fragrances">
+      <h2 id="fragrancesTitle"></h2>
+      <div id="perfumeCards" class="perfume-cards"></div>
+      <a id="galleryLink" class="gallery-link" href="gallery.html">View Our Gallery ...</a>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <h2 id="testimonialsTitle"></h2>
+      <div id="testimonialsList" class="testimonials-list"></div>
+    </section>
+
+    <!-- TWEETS -->
+    <section class="tweets">
+      <h2>Latest Posts</h2>
+      <ul id="tweetsList" class="tweets-list"></ul>
+    </section>
+
+    <!-- COLLABS -->
+    <section class="collabs">
+      <h2>Collaborations</h2>
+      <div id="collabsList" class="collabs-list"></div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="blog">
+      <h2>Blog</h2>
+      <div id="blogList" class="blog-list"></div>
+    </section>
+
+    <!-- CONTACT / FOOTER AREA -->
+    <section class="contact-strip">
+      <div class="contact-box">
+        <p><strong>Phone:</strong> <a id="telLink" href="#"></a></p>
+        <p><strong>Email:</strong> <a id="emailLink" href="#"></a></p>
+        <p id="mainAddress"></p>
+
+        <p><strong>Cities:</strong> <span id="cities"></span></p>
+        <p><strong>Socials:</strong> <span id="socialNames"></span></p>
+      </div>
+
+      <div class="team-box">
+        <h3>Our Team</h3>
+        <div id="teamList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="copyright"></p>
+  </footer>
+
+</body>
+</html>
