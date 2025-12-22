@@ -4,7 +4,6 @@ Ky projekt demonstron njohuritë bazë në zhvillimin e uebit duke përdorur HTM
 Uebsajti ka dizajn të thjeshtë, përmbajtje multimediale dhe ndërveprim përmes JavaScript-it.
 
 # Teknologjitë e Përdorura
-HTML5 - Struktura e faqeve
 CSS3 - Dizajni dhe stili 
 Video (MP4) - Funksionalitet dhe ndërveprim 
 Video (MP4) - Video Multimediale
