@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women</title>
+
+  <link rel="stylesheet" href="CSS/women.css" />
+  <script src="women.js" defer></script>
+</head>
+
+<a id="top"></a>
+<body class="light">
+
+  <header>
+    <div class="logo" id="siteName">Online Shop</div>
+
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Homepage</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="men.html">Men</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contactus.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="cart">
+      <a href="#" id="cart-toggle">Cart (<span class="cart-items" id="cartCount">0</span>)</a>
+
+      <button type="button" class="btn" id="resetCartBtn">🗑️ Reset Cart</button>
+
+      <div class="cart-dropdown" id="cart-dropdown">
+        <h3>Your Cart</h3>
+        <div class="cart-items-list" id="cartItemsList">
+          <p>Your cart is empty</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="theme-switcher">
+      <a href="#" id="themeToggle">🌙 Dark Mode</a>
+    </div>
+  </header>
+
+  <div style="background-color: #f0f0f0; padding: 10px; margin: 20px 0; border-left: 5px solid pink;">
+    <h3 class="mesazhi" id="dailyMessage"></h3>
+  </div>
+
+  <section class="hero hero-flex">
+
+  <!-- VIDEO – MAJTAS -->
+  <div class="hero-video">
+    <video autoplay muted loop playsinline>
+      <source src="video/women perfumes.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- PJESE EKZISTUESE – PA NDRYSHIME -->
+  <div class="hero-content">
+    <h1 class="welcome-message" id="welcomeTitle">Welcome to Online Shop</h1>
+    <h2 id="randomSlogan"></h2>
+
+    <button id="menuBtn">SCENTES</button>
+    <ul id="menu" class="start">
+      <li><a href="#floralscent">Floral Scent</a></li>
+      <li><a href="#warmandspicy">Warm and Spicy</a></li>
+      <li><a href="#fruitscent">Fruit Scent</a></li>
+      
+    </ul>
+  </div>
+
+</section>
+
+
+  <section class="products">
+    <h2 style="font-size: 60px;">Featured Products</h2>
+
+    <div id="floralscent">
+      <h3 class="ntitle">Floral Scent</h3>
+      <div id="floralList"></div>
+    </div>
+
+    <div id="warmandspicy">
+      <h3 class="ntitle">Warm And Spicy</h3>
+      <div id="warmList"></div>
+    </div>
+
+    <div id="fruitscent">
+      <h3 class="ntitle">Fruit Scent</h3>
+      <div id="fruitList"></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="yearNow"></span> <span id="siteNameFooter">Online Shop</span></p>
+  </footer>
+  
+
+</body>
+</html>
